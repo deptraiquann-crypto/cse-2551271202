@@ -129,8 +129,8 @@ Cả 3 thành viên cùng tham gia:
 
 ## 7. Tài liệu tham khảo
 
-[Tìm hiểu kiến thức cơ bản khi bắt đầu học C++](https://codelearn.io/sharing/kien-thuc-co-ban-khi-bat-dau-hoc-cpp?srsltid=AY6E9632eXTOGpZ0eMAaP0wF1nfNGiwakH-5TCK2B0Kr3k8rcL-PMZVz)
-[Các thuật toán và cú pháp cơ bản c++](https://blog.28tech.com.vn/c-chuong-trinh-hello-world)
+- [Tìm hiểu kiến thức cơ bản khi bắt đầu học C++](https://codelearn.io/sharing/kien-thuc-co-ban-khi-bat-dau-hoc-cpp?srsltid=AY6E9632eXTOGpZ0eMAaP0wF1nfNGiwakH-5TCK2B0Kr3k8rcL-PMZVz)
+- [Các thuật toán và cú pháp cơ bản c++](https://blog.28tech.com.vn/c-chuong-trinh-hello-world)
 
 ## 8. Thông tin nhóm thực hiện
 
