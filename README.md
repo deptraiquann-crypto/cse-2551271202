@@ -137,11 +137,7 @@ Cả 3 thành viên cùng tham gia:
 
 ## 7. Tài liệu tham khảo(Kiếm link rồi thêm sau)
 
-- https://www.learncpp.com/
-- https://en.cppreference.com/
-- https://www.w3schools.com/cpp/
-- https://cplusplus.com/
----
+[Tìm hiểu kiến thức cơ bản khi bắt đầu học C++](https://codelearn.io/sharing/kien-thuc-co-ban-khi-bat-dau-hoc-cpp?srsltid=AY6E9632eXTOGpZ0eMAaP0wF1nfNGiwakH-5TCK2B0Kr3k8rcL-PMZVz)
 
 ## 8. Thông tin nhóm thực hiện
 
