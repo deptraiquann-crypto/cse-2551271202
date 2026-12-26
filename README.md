@@ -133,6 +133,7 @@ Cả 3 thành viên cùng tham gia:
 
 - [Tìm hiểu kiến thức cơ bản khi bắt đầu học C++](https://codelearn.io/sharing/kien-thuc-co-ban-khi-bat-dau-hoc-cpp?srsltid=AY6E9632eXTOGpZ0eMAaP0wF1nfNGiwakH-5TCK2B0Kr3k8rcL-PMZVz)
 - [Các thuật toán và cú pháp cơ bản c++](https://blog.28tech.com.vn/c-chuong-trinh-hello-world)
+- [Tài liệu đối chiếu với các tài liệu trên](https://vietjack.com/cplusplus/cu_phap_cplusplus_co_ban.jsp)
 
 ## 8. Thông tin nhóm thực hiện
 
