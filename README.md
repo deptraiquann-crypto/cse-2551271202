@@ -17,7 +17,7 @@
 - JavaScript: Xử lý tương tác (nếu có).
 
 ---
-## 2. Cấu trúc file(Cập Nhật thêm sau)
+## 2. Cấu trúc file
 CPP-BASIC-WEBSITE/
 │
 ├── index.html
@@ -53,17 +53,13 @@ Website dự kiến bao gồm các chương:
 | 7 | Hàm | Khai báo, định nghĩa, tham số, giá trị trả về |
 | 8 | Bài tập thực hành | Bài tập tổng hợp và đáp án tham khảo |
 
----
-
-## 3. Cấu trúc website dự kiến(Cập nhật thêm khi có web)
+## 3. Cấu trúc website dự kiến
 
 - **Trang chủ:** Giới thiệu website và lộ trình học.
 - **Trang kiến thức:** Tổng hợp các chương học.
 - **Trang bài học:** Nội dung lý thuyết, ví dụ code và giải thích.
 - **Trang bài tập:** Các bài tập thực hành theo từng chủ đề.
 - **Trang giới thiệu:** Thông tin nhóm thực hiện dự án.
-
----
 
 ## 4. Phân công công việc
 
@@ -121,8 +117,6 @@ Cả 3 thành viên cùng tham gia:
 | Giai đoạn 5 | Kiểm thử và chỉnh sửa | Website hoàn thiện |
 | Giai đoạn 6 | Làm slide và thuyết trình | Hoàn thành báo cáo |
 
----
-
 ## 6. Tiêu chí đánh giá sản phẩm
 
 - Nội dung C++ chính xác, dễ hiểu và có hệ thống.
@@ -133,9 +127,7 @@ Cả 3 thành viên cùng tham gia:
 - Website hoạt động ổn định, không có lỗi nghiêm trọng.
 - Các thành viên nắm được tổng quan dự án để trả lời câu hỏi khi thuyết trình.
 
----
-
-## 7. Tài liệu tham khảo(Kiếm link rồi thêm sau)
+## 7. Tài liệu tham khảo
 
 [Tìm hiểu kiến thức cơ bản khi bắt đầu học C++](https://codelearn.io/sharing/kien-thuc-co-ban-khi-bat-dau-hoc-cpp?srsltid=AY6E9632eXTOGpZ0eMAaP0wF1nfNGiwakH-5TCK2B0Kr3k8rcL-PMZVz)
 
