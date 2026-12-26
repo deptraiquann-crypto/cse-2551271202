@@ -18,26 +18,28 @@
 
 ---
 ## 2. Cấu trúc file
-CPP-BASIC-WEBSITE/
-│
-├── index.html
-│
+## 📁 Cấu trúc thư mục dự án
+
+```text
+CPP-BASIC/
+├── index.html          # Trang chủ
 ├── css/
-│   └── style.css
-│
+│   └── style.css       # File định dạng giao diện
 ├── js/
-│   └── script.js
-│
-├── images/
-│   ├── logo.png
-│   ├── banner.png
-│   └── cpp-example.png
-│
-├── videos/
-│   ├── introduction.mp4
-│   └── tutorial.mp4
-│
-└── README.md
+│   └── script.js       # File JavaScript
+├── image/              # Chứa hình ảnh
+├── video/              # Chứa video
+└── README.md           # Giới thiệu dự án
+```
+
+### Mô tả các thư mục và file
+
+- `index.html`: File HTML chính của website.
+- `css/`: Chứa các file CSS dùng để thiết kế giao diện.
+- `js/`: Chứa các file JavaScript xử lý chức năng.
+- `image/`: Lưu trữ hình ảnh sử dụng trong website.
+- `video/`: Lưu trữ video bài giảng.
+- `README.md`: Giới thiệu và hướng dẫn sử dụng dự án.
 ## 3. Phạm vi nội dung website
 
 Website dự kiến bao gồm các chương:
