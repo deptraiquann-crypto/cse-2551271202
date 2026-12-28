@@ -1,0 +1,1085 @@
+{
+ "users": [
+  {
+   "id": 1,
+   "name": "Quản trị 1",
+   "email": "hoangminhphat17092007@gmail.com",
+   "passwordHash": "dfdfe609accd0da2d22a2d41fd55b4e8:0d17627f32e40c3d34f184e4b809c44ec7c4a318ed8436a4866bf9ce4571df1d",
+   "role": "admin",
+   "active": true,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 2,
+   "name": "Giảng viên A",
+   "email": "gv@example.com",
+   "password": "123456",
+   "role": "teacher",
+   "active": true,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 3,
+   "name": "Sinh viên 1",
+   "email": "sv1@example.com",
+   "password": "123456",
+   "role": "student",
+   "active": true,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 4,
+   "name": "Sinh viên 2",
+   "email": "sv2@example.com",
+   "password": "123456",
+   "role": "student",
+   "active": true,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 5,
+   "name": "Sinh viên 3",
+   "email": "sv3@example.com",
+   "password": "123456",
+   "role": "student",
+   "active": true,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 6,
+   "name": "Quản trị 2",
+   "email": "deptraiquann@gmail.com",
+   "passwordHash": "bb631f71ce85497e98f4ea6184b97ab6:919f20e63715b8da6283675f3da4eb00a14a9ad84c27133156227a37d0943d3d",
+   "role": "admin",
+   "active": true,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 7,
+   "name": "Quản trị 3",
+   "email": "soicongtu81@gmail.com",
+   "passwordHash": "ebd3a2cfda11fd87dee5ed14df48ebe1:31bbe7ef12f78020ee365e9334617a8b03dad6739aeb2d5a037938384c5fd5f1",
+   "role": "admin",
+   "active": true,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  }
+ ],
+ "languages": [
+  {
+   "id": 1,
+   "name": "C++",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 2,
+   "name": "C",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 3,
+   "name": "Python",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 4,
+   "name": "Java",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 5,
+   "name": "JavaScript",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  }
+ ],
+ "topics": [
+  {
+   "id": 1,
+   "name": "Cấu trúc chương trình",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 2,
+   "name": "Biến và kiểu dữ liệu",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 3,
+   "name": "Toán tử",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 4,
+   "name": "Câu điều kiện",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 5,
+   "name": "Vòng lặp",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 6,
+   "name": "Mảng",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 7,
+   "name": "Hàm",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 8,
+   "name": "Con trỏ",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 9,
+   "name": "Chuỗi",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 10,
+   "name": "Struct",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 11,
+   "name": "Class và OOP",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 12,
+   "name": "Vector",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  }
+ ],
+ "problems": [
+  {
+   "id": 1,
+   "title": "Xin chào",
+   "statement": "In ra Hello World",
+   "difficulty": "Dễ",
+   "topicId": 1,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 2,
+   "title": "Tổng hai số",
+   "statement": "Nhập a, b. In a+b",
+   "difficulty": "Dễ",
+   "topicId": 2,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 3,
+   "title": "Chẵn hay lẻ",
+   "statement": "Nhập n. In CHAN hoặc LE",
+   "difficulty": "Dễ",
+   "topicId": 4,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 4,
+   "title": "Tổng 1 đến n",
+   "statement": "Nhập n. In 1+2+...+n",
+   "difficulty": "Trung bình",
+   "topicId": 5,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 5,
+   "title": "Số lớn nhất",
+   "statement": "Nhập 3 số, in số lớn nhất",
+   "difficulty": "Trung bình",
+   "topicId": 4,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 6,
+   "title": "Giai thừa",
+   "statement": "Nhập n. In n!",
+   "difficulty": "Trung bình",
+   "topicId": 5,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 7,
+   "title": "Lời chào",
+   "statement": "Nhập tên (một từ), in: Xin chao <tên>",
+   "difficulty": "Dễ",
+   "topicId": 1,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 8,
+   "title": "Đổi giây",
+   "statement": "Nhập số giây, in giờ phút giây",
+   "difficulty": "Dễ",
+   "topicId": 2,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 9,
+   "title": "Thương và dư",
+   "statement": "Nhập a b, in a/b và a%b",
+   "difficulty": "Dễ",
+   "topicId": 3,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 10,
+   "title": "Năm nhuận",
+   "statement": "Nhập năm, in YES hoặc NO (dùng toán tử logic)",
+   "difficulty": "Dễ",
+   "topicId": 3,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 11,
+   "title": "Tổng mảng",
+   "statement": "Nhập n và n số, in tổng",
+   "difficulty": "Trung bình",
+   "topicId": 6,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 12,
+   "title": "Đường chéo chính",
+   "statement": "Nhập n và ma trận n x n, in tổng đường chéo chính",
+   "difficulty": "Trung bình",
+   "topicId": 6,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 13,
+   "title": "Số nguyên tố",
+   "statement": "Viết hàm kiểm tra n nguyên tố, in YES hoặc NO",
+   "difficulty": "Trung bình",
+   "topicId": 7,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 14,
+   "title": "Ước chung lớn nhất",
+   "statement": "Viết hàm UCLN của a, b",
+   "difficulty": "Trung bình",
+   "topicId": 7,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 15,
+   "title": "Hoán đổi",
+   "statement": "Đổi a, b bằng con trỏ, in a b sau khi đổi",
+   "difficulty": "Trung bình",
+   "topicId": 8,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 16,
+   "title": "Max bằng con trỏ",
+   "statement": "Nhập n và n số, duyệt bằng con trỏ, in số lớn nhất",
+   "difficulty": "Trung bình",
+   "topicId": 8,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 17,
+   "title": "Đảo chuỗi",
+   "statement": "Nhập một từ, in đảo ngược",
+   "difficulty": "Trung bình",
+   "topicId": 9,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 18,
+   "title": "Đếm nguyên âm",
+   "statement": "Nhập một từ viết thường, đếm a e i o u",
+   "difficulty": "Trung bình",
+   "topicId": 9,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 19,
+   "title": "Sinh viên điểm cao nhất",
+   "statement": "Nhập n rồi n cặp tên điểm (struct), in tên điểm cao nhất",
+   "difficulty": "Trung bình",
+   "topicId": 10,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 20,
+   "title": "Cộng thời gian",
+   "statement": "Nhập h1 m1 h2 m2 (struct), in tổng giờ phút",
+   "difficulty": "Trung bình",
+   "topicId": 10,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 21,
+   "title": "Lớp hình chữ nhật",
+   "statement": "Nhập dài rộng, class có constructor, in diện tích và chu vi",
+   "difficulty": "Trung bình",
+   "topicId": 11,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 22,
+   "title": "Tài khoản",
+   "statement": "Nhập số dư và số tiền rút (số dư private), in số còn lại hoặc FAIL",
+   "difficulty": "Trung bình",
+   "topicId": 11,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 23,
+   "title": "Sắp xếp vector",
+   "statement": "Nhập n và n số, in tăng dần",
+   "difficulty": "Trung bình",
+   "topicId": 12,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 24,
+   "title": "Lọc số chẵn",
+   "statement": "Nhập n và n số, in các số chẵn theo thứ tự",
+   "difficulty": "Trung bình",
+   "topicId": 12,
+   "languageId": 1,
+   "archived": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  }
+ ],
+ "testCases": [
+  {
+   "id": 1,
+   "problemId": 1,
+   "input": "",
+   "expectedOutput": "Hello World",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 2,
+   "problemId": 1,
+   "input": " ",
+   "expectedOutput": "Hello World",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 3,
+   "problemId": 2,
+   "input": "2 3",
+   "expectedOutput": "5",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 4,
+   "problemId": 2,
+   "input": "-1 1",
+   "expectedOutput": "0",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 5,
+   "problemId": 3,
+   "input": "4",
+   "expectedOutput": "CHAN",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 6,
+   "problemId": 4,
+   "input": "10",
+   "expectedOutput": "55",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 7,
+   "problemId": 5,
+   "input": "3 9 2",
+   "expectedOutput": "9",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 8,
+   "problemId": 6,
+   "input": "5",
+   "expectedOutput": "120",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 9,
+   "problemId": 7,
+   "input": "An",
+   "expectedOutput": "Xin chao An",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 10,
+   "problemId": 7,
+   "input": "Binh",
+   "expectedOutput": "Xin chao Binh",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 11,
+   "problemId": 8,
+   "input": "3661",
+   "expectedOutput": "1 1 1",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 12,
+   "problemId": 8,
+   "input": "59",
+   "expectedOutput": "0 0 59",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 13,
+   "problemId": 9,
+   "input": "7 2",
+   "expectedOutput": "3 1",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 14,
+   "problemId": 9,
+   "input": "20 5",
+   "expectedOutput": "4 0",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 15,
+   "problemId": 10,
+   "input": "2024",
+   "expectedOutput": "YES",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 16,
+   "problemId": 10,
+   "input": "1900",
+   "expectedOutput": "NO",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 17,
+   "problemId": 11,
+   "input": "3 1 2 3",
+   "expectedOutput": "6",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 18,
+   "problemId": 11,
+   "input": "4 5 -5 2 8",
+   "expectedOutput": "10",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 19,
+   "problemId": 12,
+   "input": "2 1 2 3 4",
+   "expectedOutput": "5",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 20,
+   "problemId": 12,
+   "input": "3 1 0 0 0 2 0 0 0 3",
+   "expectedOutput": "6",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 21,
+   "problemId": 13,
+   "input": "7",
+   "expectedOutput": "YES",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 22,
+   "problemId": 13,
+   "input": "9",
+   "expectedOutput": "NO",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 23,
+   "problemId": 14,
+   "input": "12 18",
+   "expectedOutput": "6",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 24,
+   "problemId": 14,
+   "input": "7 5",
+   "expectedOutput": "1",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 25,
+   "problemId": 15,
+   "input": "3 5",
+   "expectedOutput": "5 3",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 26,
+   "problemId": 15,
+   "input": "10 -1",
+   "expectedOutput": "-1 10",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 27,
+   "problemId": 16,
+   "input": "3 4 9 2",
+   "expectedOutput": "9",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 28,
+   "problemId": 16,
+   "input": "2 -3 -7",
+   "expectedOutput": "-3",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 29,
+   "problemId": 17,
+   "input": "hello",
+   "expectedOutput": "olleh",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 30,
+   "problemId": 17,
+   "input": "abc",
+   "expectedOutput": "cba",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 31,
+   "problemId": 18,
+   "input": "programming",
+   "expectedOutput": "3",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 32,
+   "problemId": 18,
+   "input": "sky",
+   "expectedOutput": "0",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 33,
+   "problemId": 19,
+   "input": "2 An 7 Binh 9",
+   "expectedOutput": "Binh",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 34,
+   "problemId": 19,
+   "input": "3 Chi 8 Dung 6 Em 5",
+   "expectedOutput": "Chi",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 35,
+   "problemId": 20,
+   "input": "1 50 2 20",
+   "expectedOutput": "4 10",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 36,
+   "problemId": 20,
+   "input": "0 30 0 15",
+   "expectedOutput": "0 45",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 37,
+   "problemId": 21,
+   "input": "3 4",
+   "expectedOutput": "12 14",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 38,
+   "problemId": 21,
+   "input": "5 5",
+   "expectedOutput": "25 20",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 39,
+   "problemId": 22,
+   "input": "100 30",
+   "expectedOutput": "70",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 40,
+   "problemId": 22,
+   "input": "50 80",
+   "expectedOutput": "FAIL",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 41,
+   "problemId": 23,
+   "input": "3 3 1 2",
+   "expectedOutput": "1 2 3",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 42,
+   "problemId": 23,
+   "input": "4 5 0 -2 5",
+   "expectedOutput": "-2 0 5 5",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 43,
+   "problemId": 24,
+   "input": "5 1 2 3 4 6",
+   "expectedOutput": "2 4 6",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 44,
+   "problemId": 24,
+   "input": "3 8 7 10",
+   "expectedOutput": "8 10",
+   "match": "exact",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  }
+ ],
+ "submissions": [
+  {
+   "id": 1,
+   "problemId": 1,
+   "userId": 3,
+   "code": "// bài mẫu",
+   "score": 10,
+   "status": "Đã chấm",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 2,
+   "problemId": 2,
+   "userId": 3,
+   "code": "// bài mẫu",
+   "score": 5,
+   "status": "Chờ chấm",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 3,
+   "problemId": 2,
+   "userId": 4,
+   "code": "// bài mẫu",
+   "score": 10,
+   "status": "Đã chấm",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 4,
+   "problemId": 3,
+   "userId": 4,
+   "code": "// bài mẫu",
+   "score": 0,
+   "status": "Bị từ chối",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 5,
+   "problemId": 4,
+   "userId": 5,
+   "code": "// bài mẫu",
+   "score": 10,
+   "status": "Chờ chấm",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  }
+ ],
+ "submissionResults": [
+  {
+   "id": 1,
+   "submissionId": 1,
+   "testCaseId": 1,
+   "actual": "Hello World",
+   "pass": true,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 2,
+   "submissionId": 2,
+   "testCaseId": 3,
+   "actual": "5",
+   "pass": true,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 3,
+   "submissionId": 2,
+   "testCaseId": 4,
+   "actual": "-2",
+   "pass": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 4,
+   "submissionId": 3,
+   "testCaseId": 3,
+   "actual": "5",
+   "pass": true,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 5,
+   "submissionId": 4,
+   "testCaseId": 5,
+   "actual": "LE",
+   "pass": false,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 6,
+   "submissionId": 5,
+   "testCaseId": 6,
+   "actual": "55",
+   "pass": true,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  }
+ ],
+ "quizQuestions": [
+  {
+   "id": 1,
+   "topicId": 1,
+   "question": "Hàm bắt đầu chương trình C++?",
+   "options": [
+    "start",
+    "main",
+    "run"
+   ],
+   "answer": 1,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 2,
+   "topicId": 2,
+   "question": "Kiểu lưu số thực?",
+   "options": [
+    "int",
+    "char",
+    "double"
+   ],
+   "answer": 2,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 3,
+   "topicId": 3,
+   "question": "7 / 2 với int bằng?",
+   "options": [
+    "3.5",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 4,
+   "topicId": 5,
+   "question": "Vòng lặp luôn chạy ít nhất 1 lần?",
+   "options": [
+    "for",
+    "while",
+    "do while"
+   ],
+   "answer": 2,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 5,
+   "topicId": 6,
+   "question": "Chỉ số đầu của mảng?",
+   "options": [
+    "0",
+    "1",
+    "-1"
+   ],
+   "answer": 0,
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  }
+ ],
+ "classes": [
+  {
+   "id": 1,
+   "name": "Lớp A",
+   "teacherId": 2,
+   "studentIds": [
+    3,
+    4
+   ],
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 2,
+   "name": "Lớp B",
+   "teacherId": 2,
+   "studentIds": [
+    5
+   ],
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  }
+ ],
+ "messages": [
+  {
+   "id": 1,
+   "classId": null,
+   "userId": 2,
+   "text": "Chào mọi người",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 2,
+   "classId": 1,
+   "userId": 2,
+   "text": "Lớp A nộp bài 2",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 3,
+   "classId": 1,
+   "userId": 3,
+   "text": "Vâng ạ",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 4,
+   "classId": 2,
+   "userId": 5,
+   "text": "Em hỏi bài 4",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": 5,
+   "classId": null,
+   "userId": 3,
+   "text": "Xin chào",
+   "createdAt": "2026-12-26T00:00:00Z",
+   "updatedAt": "2026-12-26T00:00:00Z"
+  }
+ ],
+ "version": 3
+}
